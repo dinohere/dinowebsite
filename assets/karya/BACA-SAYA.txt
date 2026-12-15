@@ -1,0 +1,2 @@
+Taruh file render / animasi kamu di folder ini (jpg, png, webp, mp4, webm).
+Lalu daftarkan di js/karya.js supaya muncul di bagian "Karya Render".

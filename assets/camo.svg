@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+  <!-- Seamless urban military camo: hitam, abu gelap, abu terang, putih -->
+  <rect width="320" height="160" fill="#6f6f6f"/>
+  <!-- Lapisan abu terang -->
+  <g fill="#b5b5b5">
+    <path d="M-20 12 L28 0 L62 18 L48 48 L12 42 L-20 30 Z"/>
+    <path d="M300 12 L348 0 L348 30 L300 30 Z"/>
+    <path d="M108 -10 L164 -10 L176 24 L138 38 L100 22 Z"/>
+    <path d="M108 150 L164 150 L176 170 L100 170 Z"/>
+    <path d="M214 54 L268 42 L292 78 L254 106 L206 90 Z"/>
+    <path d="M36 96 L94 84 L118 118 L82 146 L28 130 Z"/>
+  </g>
+  <!-- Lapisan abu gelap -->
+  <g fill="#383838">
+    <path d="M58 26 L112 16 L132 54 L96 76 L50 62 Z"/>
+    <path d="M174 4 L232 -6 L254 28 L216 52 L168 38 Z"/>
+    <path d="M174 164 L232 154 L254 170 L168 170 Z"/>
+    <path d="M132 88 L194 74 L216 116 L176 142 L124 124 Z"/>
+    <path d="M266 96 L320 84 L320 132 L286 142 L254 122 Z"/>
+    <path d="M-54 96 L0 84 L18 118 L-10 132 Z"/>
+  </g>
+  <!-- Lapisan hitam taktis -->
+  <g fill="#161616">
+    <path d="M16 48 L56 42 L68 72 L34 86 L8 70 Z"/>
+    <path d="M142 36 L186 28 L198 60 L162 72 L134 56 Z"/>
+    <path d="M254 6 L302 0 L314 34 L274 44 L246 28 Z"/>
+    <path d="M74 120 L122 112 L134 146 L94 158 L66 140 Z"/>
+    <path d="M206 118 L252 108 L266 142 L226 154 L198 136 Z"/>
+  </g>
+  <!-- Aksen putih/terang kecil -->
+  <g fill="#e4e4e4">
+    <path d="M84 4 L110 0 L116 18 L90 22 Z"/>
+    <path d="M228 68 L254 62 L260 82 L234 86 Z"/>
+    <path d="M150 112 L176 106 L182 126 L156 130 Z"/>
+    <path d="M14 114 L38 108 L44 128 L18 132 Z"/>
+    <path d="M292 52 L318 46 L320 68 L296 72 Z"/>
+  </g>
+</svg>
